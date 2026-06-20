@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jia Lin Cheoh — Designer & Engineer</title>
+  <meta name="description" content="Jia Lin Cheoh designs and builds native iOS apps with on-device machine learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="nav-name" href="#top">Jia Lin Cheoh</a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/jialincheoh" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Designer &amp; Engineer</p>
+      <h1>I build native iOS apps with<br /><span class="accent">on-device machine learning.</span></h1>
+      <p class="lede">
+        Swift and SwiftUI on the surface, real ML underneath — and all of it runs on the
+        device, with nothing sent to a server. Three apps, three different techniques.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#work">View work</a>
+        <a class="btn" href="https://github.com/jialincheoh" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+
+    <section id="work" class="work">
+      <!-- Veil -->
+      <article class="project">
+        <div class="project-copy">
+          <p class="kicker">01 — Social</p>
+          <h2>Veil</h2>
+          <p class="tagline">Privacy-first dating that hides you by default.</p>
+          <p class="desc">
+            A full SwiftUI product where privacy is the brand: incognito, hide-from-contacts,
+            and locked photos are on by default. The daily match feed is ordered by an on-device
+            logistic-regression model that learns from your choices, and a second model predicts
+            which conversations are about to go quiet.
+          </p>
+          <ul class="tags">
+            <li>Swift</li><li>SwiftUI</li><li>On-device ML</li><li>Learning-to-rank</li>
+          </ul>
+          <a class="project-link" href="https://github.com/jialincheoh/veil" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+        <div class="project-shot"><img src="assets/veil.png" alt="Veil app screenshot" loading="lazy" /></div>
+      </article>
+
+      <!-- Prism -->
+      <article class="project reverse">
+        <div class="project-copy">
+          <p class="kicker">02 — Computer vision</p>
+          <h2>Prism</h2>
+          <p class="tagline">Search your photos by meaning — entirely on-device.</p>
+          <p class="desc">
+            Three on-device techniques working together: Vision feature-print embeddings for
+            visual similarity, NLEmbedding for semantic text search, and k-means clustering for
+            smart albums. A resilient embedder falls back gracefully when the Neural Engine isn't
+            available, with a documented CLIP upgrade path.
+          </p>
+          <ul class="tags">
+            <li>Vision</li><li>NLEmbedding</li><li>Clustering</li><li>Core ML</li>
+          </ul>
+          <a class="project-link" href="https://github.com/jialincheoh/prism" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+        <div class="project-shot"><img src="assets/prism.png" alt="Prism app screenshot" loading="lazy" /></div>
+      </article>
+
+      <!-- Abode -->
+      <article class="project">
+        <div class="project-copy">
+          <p class="kicker">03 — Maps &amp; regression</p>
+          <h2>Abode</h2>
+          <p class="tagline">Real estate search with an on-device price model.</p>
+          <p class="desc">
+            MapKit search with price pins colored by deal score. A linear-regression model —
+            written from scratch with gradient descent and feature standardization — trains
+            locally to predict a fair price for each listing and surface genuine deals from
+            overpriced homes.
+          </p>
+          <ul class="tags">
+            <li>MapKit</li><li>Linear regression</li><li>SwiftUI</li><li>On-device ML</li>
+          </ul>
+          <a class="project-link" href="https://github.com/jialincheoh/abode" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+        <div class="project-shot"><img src="assets/abode.png" alt="Abode app screenshot" loading="lazy" /></div>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>
+        I'm a designer and engineer focused on on-device, privacy-preserving machine learning.
+        I completed Stanford's graduate ML courses — CS229, CS224N, CS224R, and CS236 — and I
+        build native iOS apps in Swift where the intelligence runs entirely on the device.
+      </p>
+      <p>
+        Each project here ships with a clean architecture and tests that prove the models
+        actually work, not just compile. I care about the details: restraint, clarity, and
+        software that feels effortless to use.
+      </p>
+      <p class="contact">
+        <a href="mailto:jialincheoh9@gmail.com">jialincheoh9@gmail.com</a>
+        <span class="dot">·</span>
+        <a href="https://github.com/jialincheoh" target="_blank" rel="noopener">github.com/jialincheoh</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Jia Lin Cheoh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

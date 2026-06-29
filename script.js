@@ -11,4 +11,4 @@ const observer = new IntersectionObserver((entries) => {
   }
 }, { threshold: 0.15 });
 
-document.querySelectorAll(".project, .about").forEach((el) => observer.observe(el));
+document.querySelectorAll(".project, .about, .role").forEach((el) => observer.observe(el));
